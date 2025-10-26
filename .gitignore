@@ -1,0 +1,27 @@
+# Compilação
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs e temporários
+*.log
+*.tmp
+
+# Diretórios de build e saída
+/bin/
+/build/
+/out/
+/target/
+
+# Bibliotecas externas (se tiver)
+lib/
+
+# Configurações de IDEs
+/.vscode/
+/.idea/
+/.settings/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
